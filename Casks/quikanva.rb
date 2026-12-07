@@ -1,6 +1,6 @@
 cask "quikanva" do
-  version "0.4.1"
-  sha256 "8ea796faac606c02e546ec9181ec2d499d9040a16a2da304489c385a70f84cc1"
+  version "0.4.2"
+  sha256 "c1b77b487cc75f6123acf9a6c23faf960b785d727a8baf4231c3d2b6efe92220"
 
   url "https://github.com/mikr13/quikanva/releases/download/v#{version}/Quikanva-#{version}.zip"
   name "Quikanva"
